@@ -1,0 +1,17 @@
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/bin/Debug/net10.0/FileDirectory.Task
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/bin/Debug/net10.0/FileDirectory.Task.deps.json
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/bin/Debug/net10.0/FileDirectory.Task.runtimeconfig.json
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/bin/Debug/net10.0/FileDirectory.Task.dll
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/bin/Debug/net10.0/FileDirectory.Task.pdb
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.GeneratedMSBuildEditorConfig.editorconfig
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.AssemblyInfoInputs.cache
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.AssemblyInfo.cs
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.csproj.CoreCompileInputs.cache
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.dll
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/refint/FileDirectory.Task.dll
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.pdb
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.genruntimeconfig.cache
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/ref/FileDirectory.Task.dll
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDirectory.Task.csproj.AssemblyReference.cache
+/Users/khatira/Desktop/FileDirectory.Task/FileDirectory.Task/obj/Debug/net10.0/FileDire.AC7D7752.Up2Date
